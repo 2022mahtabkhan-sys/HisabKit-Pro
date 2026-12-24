@@ -1,0 +1,6 @@
+{
+  "name": "HisabKit Pro",
+  "description": "Smart on-device ledger and calculator bookkeeping app for tracking receivable and payable accounts in PKR with JSON and CSV backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
